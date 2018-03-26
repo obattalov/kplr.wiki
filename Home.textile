@@ -1,0 +1,12 @@
+Welcome to the kplr wiki!
+
+Forwarder takes a configuration from config file "config.json".
+It consists of:
+* AgregatorIP: "ip_address:port" string
+* RecieverIP: "ip_address:port" string
+* Jornals: array of next records:
+** Journal: string // the source log file.name
+** LogPriority: int // syslog log priority
+** LogTag: string // log identificator
+
+
